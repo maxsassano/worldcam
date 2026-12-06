@@ -1,5 +1,10 @@
 # WorldCam
 
+<p align="center">
+  <img src="Screen/Worldcam-banner.png" alt="IlluminaGIS" width="100%">
+</p>
+
+
 🇮🇹 [Italiano](#-italiano) · 🇬🇧 [English](#-english)
 
 ---
