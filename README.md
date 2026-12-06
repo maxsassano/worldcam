@@ -1,7 +1,7 @@
 # WorldCam
 
 <p align="center">
-  <img src="Screen/Worldcam-banner.png" alt="IlluminaGIS" width="100%">
+  <img src="Screen/Worldcam-banner.png" alt="WorldCam" width="100%">
 </p>
 
 
